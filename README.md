@@ -1,20 +1,21 @@
-Yash plugin for Dotclear 2
+# Plugin Yash pour Dotclear 2
 
 [![Release](https://img.shields.io/github/v/release/franck-paul/yash)](https://github.com/franck-paul/yash/releases)
 [![Date](https://img.shields.io/github/release-date/franck-paul/yash)](https://github.com/franck-paul/yash/releases)
 [![Issues](https://img.shields.io/github/issues/franck-paul/yash)](https://github.com/franck-paul/yash/issues)
 [![License](https://img.shields.io/github/license/franck-paul/yash)](https://github.com/franck-paul/yash/blob/main/LICENSE)
 
-==========================
+## Présentation
 
-Packaging [Syntax Highlighter script](http://alexgorbatchev.com/SyntaxHighlighter) from Alex Gorbatchev
+Intègre SyntaxHighlighter pour afficher avec coloration syntaxique les extraits de code des billets.
 
-Available syntaxes
-------------------
+Basé sur le script [SyntaxHighlighter](http://alexgorbatchev.com/SyntaxHighlighter) créé par Alex Gorbatchev.
 
-| Language code | Syntaxe             |
+## Langages disponibles
+
+| Code du langage | Syntaxe              |
 | ------------- | ------------------- |
-| plain         | Plain Text          |
+| plain         | Texte brut          |
 | applescript   | AppleScript         |
 | as3           | ActionScript3       |
 | bash          | Bash/shell          |
@@ -42,17 +43,15 @@ Available syntaxes
 | ts            | TypeScript          |
 | vb            | Visual Basic        |
 | xml           | XML/XSLT/XHTML/HTML |
-| yaml          | Yaml                |
+| yaml          | YAML                |
 
-Usage
------
+## Utilisation
 
-Activate the plugin for the blog (see main setting page of this plugin)
+Activez le plugin pour le blog depuis sa page principale de réglages.
 
-Syntax
-------
+## Syntaxe
 
-Wiki:
+Wiki :
 
 ```
 ///yash language_code
@@ -60,7 +59,7 @@ Wiki:
 ///
 ```
 
-HTML/Markdown:
+HTML/Markdown :
 
 ```html
 <pre class="brush: language_code">
@@ -68,14 +67,13 @@ HTML/Markdown:
 </pre>
 ```
 
-A toolbar button is available for dcLegacyEditor (wiki/markown and wysiwyg in source mode) to select syntax
+Un bouton de la barre d’outils de dcLegacyEditor permet de sélectionner le langage (en modes wiki, Markdown et WYSIWYG avec l’éditeur source).
 
-Options
--------
+## Options
 
-SyntaxeHL: the ///[language_code] wiki macro is supported by Yash (if enabled in settings) for the following languages:
+SyntaxeHL : si cette option est activée dans les réglages, Yash prend en charge la macro wiki `///[language_code]` pour les langages suivants :
 
-| SyntaxeHL     | Yash langage code |
+| SyntaxeHL     | Code de langage Yash |
 | ------------- | ----------------- |
 | 4cs           |                   |
 | abap          |                   |
@@ -253,4 +251,3 @@ SyntaxeHL: the ///[language_code] wiki macro is supported by Yash (if enabled in
 | xorg_conf     |                   |
 | xpp           |                   |
 | z80           |                   |
-
