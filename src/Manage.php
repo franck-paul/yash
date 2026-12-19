@@ -188,7 +188,10 @@ class Manage
             __('Tomorrow Night')  => 'TomorrowNight',
         ];
 
-        App::backend()->page()->openModule(My::name());
+        App::backend()->page()->openModule(
+            My::name(),
+            App::backend()->page()->jsConfirmClose('yash_options')
+        );
 
         echo App::backend()->page()->breadcrumb(
             [
